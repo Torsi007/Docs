@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ping Pong</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hud">
+        <div class="scoreboard" aria-live="polite">
+          <div class="score">
+            <span class="label">You</span>
+            <strong id="player-score">0</strong>
+          </div>
+          <div class="score">
+            <span class="label">CPU</span>
+            <strong id="cpu-score">0</strong>
+          </div>
+        </div>
+        <p class="hint" id="hint">Move the mouse, or use W/S or the arrow keys</p>
+      </header>
+
+      <div class="table-wrap">
+        <canvas id="table" width="900" height="540" aria-label="Ping pong table"></canvas>
+        <div class="overlay" id="overlay">
+          <p class="overlay-kicker" id="overlay-kicker">Ping Pong</p>
+          <h1 id="overlay-title">Ready to play?</h1>
+          <p id="overlay-copy">First to 7 points wins. Click, tap, or press Space to start.</p>
+          <button type="button" id="start-btn">Start match</button>
+        </div>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
